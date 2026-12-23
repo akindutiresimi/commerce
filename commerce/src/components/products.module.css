@@ -1,0 +1,16 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.products {
+    display: grip;
+    grid-template-columns: 1fr 1fr 1fr;
+
+}
+
+.products img{
+    width: 300%;
+    height: 350%;
+
+}
